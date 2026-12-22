@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Paracetamol",
+        "dosage": "500 mg",
+        "purpose": "Fever and pain relief"
+    },
+    {
+        "name": "Cetirizine",
+        "dosage": "10 mg",
+        "purpose": "Allergy relief"
+    }
+]
